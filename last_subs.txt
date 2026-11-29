@@ -40,7 +40,6 @@
 89b9931.assets.preprod-design-system.grammarlyaws.com
 8m96zhjt3x.grammarly.com
 93dd71a.assets.preprod-design-system.grammarlyaws.com
-_dmarc.coda.io
 _dmarc.grammarly.io
 _dmarc.superhuman.com
 a11ada7.assets.preprod-design-system.grammarlyaws.com
@@ -526,9 +525,7 @@ demo.qa-sandbox.grammarlyaws.com
 denali-bazel-vpce-qa-core.preprod-testing-tools.grammarlyaws.com
 denali-bazel.preprod-testing-tools.grammarlyaws.com
 denali-bazelbb.features.grammarlyaws.com
-denali-blue.denali-fb.grammarly.com
 denali-blue.grammarly.com
-denali-blue.train.pro.denali-fb.grammarly.com
 denali-cli-monitoring.preprod-testing-tools.grammarlyaws.com
 denali-fb.grammarly.com
 denali-local.grammarly.com
@@ -1500,7 +1497,6 @@ private.private-apisix.k8s-blue.qa-core.grammarlyaws.com
 private.private-apisix.k8s-green.preprod-core.grammarlyaws.com
 private.private-apisix.k8s-green.qa-core.grammarlyaws.com
 private.proofit.grammarly.io
-pro.denali-fb.grammarly.com
 prod-acquisition-web.grammarlyaws.com
 prod-analytics-db.db.prod-analytics.grammarlyaws.com
 prod-analytics.grammarlyaws.com
@@ -2151,10 +2147,8 @@ schema-registry.qa-snippets.grammarlyaws.com
 schemas.grammarly.com
 sdb.grammarly.com
 sdm-gateway-1-us-east-1.coda.io
-sdm-gateway-1.adhoc.coda.io
 sdm-gateway-1.coda.io
 sdm-gateway-2-us-east-1.coda.io
-sdm-gateway-2.adhoc.coda.io
 sdm-gateway-2.coda.io
 sdm-gateway-us-east-1.head.coda.io
 sdm-gateway.adhoc.coda.io
@@ -2282,7 +2276,6 @@ statsig.coda.io
 status.coda.io
 status.grammarly.com
 status.superhuman.com
-statuspage-notifications.coda.io
 stereoscope.grammarly.io
 stereoscope.preprod-clang-toolkit.grammarlyaws.com
 stereoscope.prod-clang-toolkit.grammarlyaws.com
@@ -2344,7 +2337,6 @@ tr.grammarly.com
 traces.grammarly.io
 tracking-storage.grammarly.com
 tracksp.grammarly.com
-train.pro.denali-fb.grammarly.com
 trainspotter.platform.grammarlyaws.com
 trainspotter.qa-platform.grammarlyaws.com
 travisci.common.grammarlyaws.com
