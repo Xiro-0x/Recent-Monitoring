@@ -40,8 +40,6 @@
 89b9931.assets.preprod-design-system.grammarlyaws.com
 8m96zhjt3x.grammarly.com
 93dd71a.assets.preprod-design-system.grammarlyaws.com
-_dmarc.grammarly.io
-_dmarc.superhuman.com
 a11ada7.assets.preprod-design-system.grammarlyaws.com
 a4e072f5e3.preprod-design-system.grammarlyaws.com
 a5b9ac7.assets.preprod-design-system.grammarlyaws.com
@@ -525,7 +523,9 @@ demo.qa-sandbox.grammarlyaws.com
 denali-bazel-vpce-qa-core.preprod-testing-tools.grammarlyaws.com
 denali-bazel.preprod-testing-tools.grammarlyaws.com
 denali-bazelbb.features.grammarlyaws.com
+denali-blue.denali-fb.grammarly.com
 denali-blue.grammarly.com
+denali-blue.train.pro.denali-fb.grammarly.com
 denali-cli-monitoring.preprod-testing-tools.grammarlyaws.com
 denali-fb.grammarly.com
 denali-local.grammarly.com
@@ -622,7 +622,6 @@ email.coda.io
 email.gh-mail.coda.io
 email.grammarly.com
 email.recruiting.grammarly.com
-email.superhuman.com
 emailfeedback.grammarly.com
 embeddings-indexing.adhoc.coda.io
 embeddings-indexing.coda.io
@@ -1497,6 +1496,7 @@ private.private-apisix.k8s-blue.qa-core.grammarlyaws.com
 private.private-apisix.k8s-green.preprod-core.grammarlyaws.com
 private.private-apisix.k8s-green.qa-core.grammarlyaws.com
 private.proofit.grammarly.io
+pro.denali-fb.grammarly.com
 prod-acquisition-web.grammarlyaws.com
 prod-analytics-db.db.prod-analytics.grammarlyaws.com
 prod-analytics.grammarlyaws.com
@@ -2221,7 +2221,6 @@ sm-scim-ext.qa-redwall.grammarlyaws.com
 smith-api.pplane.grammarly.io
 smith.pplane.grammarly.io
 snapshots.grammarly.io
-snapshots.snapshots.grammarly.io
 snippets.grammarly.com
 snippets.preprod-snippets.grammarlyaws.com
 snippets.qa-snippets.grammarlyaws.com
@@ -2337,6 +2336,7 @@ tr.grammarly.com
 traces.grammarly.io
 tracking-storage.grammarly.com
 tracksp.grammarly.com
+train.pro.denali-fb.grammarly.com
 trainspotter.platform.grammarlyaws.com
 trainspotter.qa-platform.grammarlyaws.com
 travisci.common.grammarlyaws.com
