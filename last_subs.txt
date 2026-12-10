@@ -40,8 +40,6 @@
 89b9931.assets.preprod-design-system.grammarlyaws.com
 8m96zhjt3x.grammarly.com
 93dd71a.assets.preprod-design-system.grammarlyaws.com
-_dmarc.codacontent.io
-_dmarc.grammarly.io
 a11ada7.assets.preprod-design-system.grammarlyaws.com
 a4e072f5e3.preprod-design-system.grammarlyaws.com
 a5b9ac7.assets.preprod-design-system.grammarlyaws.com
@@ -85,7 +83,6 @@ admin.auth.superhuman.com
 admin.coda.io
 admin.dev.coda.io
 admin.dev.grammarly.io
-admin.dev.grammarlyaws.com
 admin.head.coda.io
 admin.preprod-proofit.grammarlyaws.com
 admin.proofit.grammarly.io
@@ -215,7 +212,6 @@ api.teams.grammarly.io
 api.temporal.grammarly.io
 apigw.prod-platform-plane.grammarlyaws.com
 apigw.research.dplane.grammarly.io
-app.dev.grammarlyaws.com
 app.grammarly.com
 app.superhuman.com
 apple.coda.io
@@ -2236,7 +2232,6 @@ sm-scim-ext.qa-redwall.grammarlyaws.com
 smith-api.pplane.grammarly.io
 smith.pplane.grammarly.io
 snapshots.grammarly.io
-snapshots.snapshots.grammarly.io
 snippets.grammarly.com
 snippets.preprod-snippets.grammarlyaws.com
 snippets.qa-snippets.grammarlyaws.com
@@ -2548,6 +2543,7 @@ www.blog.grammarly.com
 www.blog.superhuman.com
 www.coda.io
 www.dev.grammarly.com
+www.dev.grammarly.io
 www.dev.v.grammarly.com
 www.grammarly.com
 www.narnia.it.grammarlyaws.com
