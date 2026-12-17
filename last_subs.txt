@@ -40,8 +40,6 @@
 89b9931.assets.preprod-design-system.grammarlyaws.com
 8m96zhjt3x.grammarly.com
 93dd71a.assets.preprod-design-system.grammarlyaws.com
-_dmarc.coda.io
-_dmarc.superhuman.com
 a11ada7.assets.preprod-design-system.grammarlyaws.com
 a4e072f5e3.preprod-design-system.grammarlyaws.com
 a5b9ac7.assets.preprod-design-system.grammarlyaws.com
@@ -611,7 +609,6 @@ email.coda.io
 email.gh-mail.coda.io
 email.grammarly.com
 email.recruiting.grammarly.com
-email.superhuman.com
 emailfeedback.grammarly.com
 embeddings-indexing.adhoc.coda.io
 embeddings-indexing.coda.io
@@ -1426,6 +1423,7 @@ preprod-temporal-ui.preprod-billing.grammarlyaws.com
 preprod-testing-tools.grammarlyaws.com
 preprod-text-processing.grammarlyaws.com
 preprod-treatment-int.preprod-experimentation.grammarlyaws.com
+preprod-treatment.preprod-experimentation.grammarlyaws.com
 preprod-uphookhub.preprod-uphookhub.grammarlyaws.com
 preprod-vox.grammarlyaws.com
 preprod-vpc.grammarlyaws.com
@@ -1484,6 +1482,7 @@ prod-data-plane-green.core-prod.grammarlyaws.com
 prod-data-plane-green.prod-data-plane.grammarlyaws.com
 prod-data-plane.core-prod.grammarlyaws.com
 prod-data-plane.grammarlyaws.com
+prod-data-plane.prod-data-plane.grammarlyaws.com
 prod-data-platform.grammarlyaws.com
 prod-data-private-https.acquisition.grammarlyaws.com
 prod-data.acquisition.grammarlyaws.com
@@ -1703,6 +1702,7 @@ qa-analytics.grammarlyaws.com
 qa-android.grammarlyaws.com
 qa-anniversary-swag-store.grammarlyaws.com
 qa-artifactory.artifactory.qa-platform.grammarlyaws.com
+qa-artifactory.grammarlyaws.com
 qa-artifactory.platform.grammarlyaws.com
 qa-artur-demo-33.qa-platform.grammarlyaws.com
 qa-artur-demo-java.qa-platform.grammarlyaws.com
@@ -1884,6 +1884,7 @@ qa-payments-public-api.qa-billing.grammarlyaws.com
 qa-payments-webhooks.qa-billing.grammarlyaws.com
 qa-platform-green.qa-platform.grammarlyaws.com
 qa-platform.grammarlyaws.com
+qa-platform.qa-platform.grammarlyaws.com
 qa-poc-nodejs-api.sandbox.grammarlyaws.com
 qa-poc-nodejs-fargate-api.sandbox.grammarlyaws.com
 qa-privacy.qa-privacy.grammarlyaws.com
@@ -2049,10 +2050,8 @@ sbu.grammarly.com
 schemas.grammarly.com
 sdb.grammarly.com
 sdm-gateway-1-us-east-1.coda.io
-sdm-gateway-1.adhoc.coda.io
 sdm-gateway-1.coda.io
 sdm-gateway-2-us-east-1.coda.io
-sdm-gateway-2.adhoc.coda.io
 sdm-gateway-2.coda.io
 sdm-gateway-us-east-1.head.coda.io
 sdm-gateway.adhoc.coda.io
@@ -2173,7 +2172,6 @@ statsig.coda.io
 status.coda.io
 status.grammarly.com
 status.superhuman.com
-statuspage-notifications.coda.io
 stereoscope.grammarly.io
 stereoscope.preprod-clang-toolkit.grammarlyaws.com
 stereoscope.prod-clang-toolkit.grammarlyaws.com
@@ -2325,6 +2323,7 @@ vpce-feature-store-grpc.qa-feature-store.grammarlyaws.com
 vpce-pp-treatment.preprod-experimentation.grammarlyaws.com
 vpce-preprod-airflow.preprod-nlp-processing.grammarlyaws.com
 vpce-preprod-apisix.preprod-data-plane.grammarlyaws.com
+vpce-preprod-auth-ext.preprod-auth.grammarlyaws.com
 vpce-preprod-auth.preprod-auth.grammarlyaws.com
 vpce-preprod-common-api.preprod-data-plane.grammarlyaws.com
 vpce-preprod-docproc.preprod-core.grammarlyaws.com
@@ -2333,14 +2332,17 @@ vpce-prod-airflow.nlp-processing.grammarlyaws.com
 vpce-prod-argocd-sparta.prod-red-valley.grammarlyaws.com
 vpce-prod-artifactory7.prod-artifactory.grammarlyaws.com
 vpce-prod-auth.auth-prod.grammarlyaws.com
+vpce-prod-cloud-bridge-gate.core-prod.grammarlyaws.com
 vpce-prod-datacat-auth-regular.nlp-processing.grammarlyaws.com
 vpce-prod-datacat-red.nlp-processing.grammarlyaws.com
 vpce-prod-datacat-regular.nlp-processing.grammarlyaws.com
 vpce-prod-datacat.nlp-processing.grammarlyaws.com
 vpce-prod-docproc.core-prod.grammarlyaws.com
 vpce-prod-gitlab-server.platform.grammarlyaws.com
+vpce-prod-hackerman.core-prod.grammarlyaws.com
 vpce-prod-hackermango-config.prod-hackermango.grammarlyaws.com
 vpce-prod-hmg-releases.prod-hackermango.grammarlyaws.com
+vpce-prod-msync.acquisition.grammarlyaws.com
 vpce-prod-prometheus-vmagent.prod-monitoring.grammarlyaws.com
 vpce-prod-research-apisix.prod-data-plane.grammarlyaws.com
 vpce-prod-sourcegraph.prod-sourcegraph.grammarlyaws.com
@@ -2350,12 +2352,15 @@ vpce-qa-airflow.qa-nlp-processing.grammarlyaws.com
 vpce-qa-apisix.qa-data-plane.grammarlyaws.com
 vpce-qa-artifactory.qa-platform.grammarlyaws.com
 vpce-qa-auth.qa-auth.grammarlyaws.com
+vpce-qa-common-api-wr-ins.qa-core.grammarlyaws.com
 vpce-qa-common-api.qa-data-plane.grammarlyaws.com
+vpce-qa-cortex-ui.qa-platform.grammarlyaws.com
 vpce-qa-datacat-red.qa-nlp-processing.grammarlyaws.com
 vpce-qa-datacat-regular.qa-nlp-processing.grammarlyaws.com
 vpce-qa-datacat.qa-nlp-processing.grammarlyaws.com
 vpce-qa-docproc.qa-core.grammarlyaws.com
 vpce-qa-gitlab.qa-platform.grammarlyaws.com
+vpce-qa-iam-plink-test-alb.qa-platform.grammarlyaws.com
 vpce-qa-qa-apisix.qa-data-plane.grammarlyaws.com
 vpce-qa-token-mediating-backend.qa-auth.grammarlyaws.com
 vpce-qa-tokens.qa-auth.grammarlyaws.com
@@ -2409,6 +2414,7 @@ www.blog.grammarly.com
 www.blog.superhuman.com
 www.coda.io
 www.dev.grammarly.com
+www.dev.grammarly.io
 www.dev.v.grammarly.com
 www.grammarly.com
 www.narnia.it.grammarlyaws.com
