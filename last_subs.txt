@@ -2370,6 +2370,7 @@ wcdn.admin.adhoc.coda.io
 wcdn.calc.adhoc.coda.io
 wcdn.docservice.adhoc.coda.io
 wcdn.fetcher.adhoc.coda.io
+we.are.superhuman.com
 weaknessisourpower.dapi.grammarly.com
 web.qa-genius.grammarlyaws.com
 web.superhuman.com
