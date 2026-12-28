@@ -40,7 +40,6 @@
 89b9931.assets.preprod-design-system.grammarlyaws.com
 8m96zhjt3x.grammarly.com
 93dd71a.assets.preprod-design-system.grammarlyaws.com
-_dmarc.grammarly.com
 a11ada7.assets.preprod-design-system.grammarlyaws.com
 a4e072f5e3.preprod-design-system.grammarlyaws.com
 a5b9ac7.assets.preprod-design-system.grammarlyaws.com
@@ -84,6 +83,7 @@ admin.auth.superhuman.com
 admin.coda.io
 admin.dev.coda.io
 admin.dev.grammarly.io
+admin.dev.grammarlyaws.com
 admin.head.coda.io
 admin.preprod-proofit.grammarlyaws.com
 admin.proofit.grammarly.io
@@ -210,6 +210,7 @@ api.teams.grammarly.io
 api.temporal.grammarly.io
 apigw.prod-platform-plane.grammarlyaws.com
 apigw.research.dplane.grammarly.io
+app.dev.grammarlyaws.com
 app.grammarly.com
 app.superhuman.com
 apple.coda.io
@@ -604,14 +605,11 @@ elastic-data.grammarly.io
 elastic.grammarly.io
 elb-irl-amz.nimbus.bitdefender.netauth.grammarly.com
 em.grammarly.com
-em136.cs.grammarly.com
 email-assets.superhuman.com
-email-cdn.grammarly.com
 email-link.superhuman.com
 email.coda.io
 email.gh-mail.coda.io
 email.grammarly.com
-email.link.superhuman.com
 email.recruiting.grammarly.com
 emailfeedback.grammarly.com
 embeddings-indexing.adhoc.coda.io
@@ -979,7 +977,6 @@ hidden.fridge.prod-fridge.grammarlyaws.com
 hidden.fridge.qa-fridge.grammarlyaws.com
 hidden.sensei.preprod-sensei.grammarlyaws.com
 hidden.sensei.qa-sensei.grammarlyaws.com
-highspot.grammarly.com
 homie-bot.gwplane.grammarly.io
 hs.superhuman.com
 huayang.adhoc.coda.io
@@ -1081,7 +1078,6 @@ linear.gitlab.grammarly.io
 links.superhuman.com
 localhost.em.grammarly.com
 localhost.security.grammarly.com
-localhost.send.grammarly.com
 log-at.grammarly.io
 log-balto.grammarly.io
 log-csp.grammarly.io
@@ -2181,8 +2177,6 @@ statsig.coda.io
 status.coda.io
 status.grammarly.com
 status.superhuman.com
-statuspage-notifications.grammarly.com
-statuspage-notifications.notifications.grammarly.com
 stereoscope.grammarly.io
 stereoscope.preprod-clang-toolkit.grammarlyaws.com
 stereoscope.prod-clang-toolkit.grammarlyaws.com
@@ -2199,7 +2193,6 @@ superhuman-docs.femetrics.grammarly.io
 superhuman-drop.pplane.grammarly.io
 superhuman.com
 superhumanhub.femetrics.grammarly.io
-supplements.superhuman.com
 support-automations-k8s.subscription.grammarlyaws.com
 support-automations.subscription.grammarlyaws.com
 support.grammarly.com
@@ -2391,7 +2384,6 @@ wcdn.admin.adhoc.coda.io
 wcdn.calc.adhoc.coda.io
 wcdn.docservice.adhoc.coda.io
 wcdn.fetcher.adhoc.coda.io
-we.are.superhuman.com
 weaknessisourpower.dapi.grammarly.com
 web.qa-genius.grammarlyaws.com
 web.superhuman.com
